@@ -65,9 +65,9 @@ Y= A⊕B
 **PROGRAM**
 
 Program for logic gates and verify its truth table in quartus using Verilog programming
-```
-Developed by: sairam v
-RegisterNumber: 212225230237
+```c
+Developed by: KARTHIKEYAN A
+RegisterNumber: 212225230131
 module exp1(a,b,c,d,e);
 input a,b;
 output c,d,e;
